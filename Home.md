@@ -1,3 +1,3 @@
 ## GWalidate Wiki
 
- - Diagrams
+ - [Diagrams](https://github.com/alextby/gwalidate/wiki/Diagrams)
